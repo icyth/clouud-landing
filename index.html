@@ -55,21 +55,7 @@
   </style>
 </head>
 <body class="antialiased selection:bg-[#95B6C8]/30">
-
-  <!-- Local Missing-Image Helper -->
-  <div id="missingBanner" class="hidden bg-amber-50 border-b border-amber-200 px-4 py-2 text-center text-[11px] text-amber-900">
-    Some images weren’t found in this folder yet (check filenames: <code>banner.png</code>, <code>hem-banner.jpg</code>, <code>softness-banner.png</code>, <code>item1.png</code>, <code>item2.png</code>, <code>item3.png</code>).
-    <button onclick="document.getElementById('localPicker').classList.toggle('hidden')" class="underline font-semibold ml-1 cursor-pointer">Preview files manually</button>
-    <div id="localPicker" class="hidden mt-2 flex flex-wrap justify-center gap-2">
-      <label class="px-2 py-1 bg-white border rounded cursor-pointer">Storebanner <input type="file" accept="image/*" class="hidden" onchange="previewLocal('img-banner', this)"></label>
-      <label class="px-2 py-1 bg-white border rounded cursor-pointer">1st Skyline <input type="file" accept="image/*" class="hidden" onchange="previewLocal('img-hem', this)"></label>
-      <label class="px-2 py-1 bg-white border rounded cursor-pointer">2nd Softness <input type="file" accept="image/*" class="hidden" onchange="previewLocal('img-soft', this)"></label>
-      <label class="px-2 py-1 bg-white border rounded cursor-pointer">Item 1 <input type="file" accept="image/*" class="hidden" onchange="previewLocal('img-item1', this)"></label>
-      <label class="px-2 py-1 bg-white border rounded cursor-pointer">Item 2 <input type="file" accept="image/*" class="hidden" onchange="previewLocal('img-item2', this)"></label>
-      <label class="px-2 py-1 bg-white border rounded cursor-pointer">Item 3 <input type="file" accept="image/*" class="hidden" onchange="previewLocal('img-item3', this)"></label>
-    </div>
-  </div>
-
+  
   <!-- ================= SKIMS TOP BAR ================= -->
   <div class="bg-[#FFFFFD] border-b border-[#E0CFCC]/60 px-4 sm:px-8 py-2 flex items-center justify-between text-[11px]">
     <a href="#" class="brand-font text-lg sm:text-xl font-bold text-[#6286A9] tracking-tight">clouud</a>
